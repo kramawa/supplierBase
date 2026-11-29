@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /api/
+Disallow: /access.html
+Disallow: /register.html

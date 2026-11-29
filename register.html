@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#080e16">
+    <title>First start | Supplier Base</title>
+    <meta name="description" content="Create a business account for the Supplier Base manufacturing network.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="First start | Supplier Base">
+    <meta property="og:description" content="Create a business account for the Supplier Base manufacturing network.">
+    <meta name="robots" content="noindex,follow">
+    <link rel="stylesheet" href="css/styles.css">
+    <script defer src="js/main.js"></script>
+</head>
+
+<body><a class="skip" href="#main">Skip to content</a>
+    <header><a href="index.html" aria-label="Supplier Base home"><img class="brand" src="assets/brand.webp"
+                alt="Supplier Base"></a>
+        <nav aria-label="Main navigation"><a href="offering.html">Offering</a><a
+                href="index.html#investors">Investors</a><a href="index.html#vision">Vision</a><a
+                href="about.html">About us</a><a href="index.html#contact">Contact</a><a class="navlogin"
+                href="access.html">Log in</a></nav>
+    </header>
+    <main id="main">
+        <section class="page">
+            <p class="over">First start</p>
+            <h1>Register<span>.</span></h1>
+            <p class="lede">Choose your role and use your company email for immediate access to your workspace. Scouting
+                and profile editing unlock after verification.</p>
+            <form id="auth" method="post" data-mode="register"><label>Account type<select name="role">
+                        <option>OEM</option>
+                        <option>Supplier</option>
+                    </select></label><label>Company name<input name="company" required
+                        autocomplete="organization"></label><label>Business email<input type="email" name="email"
+                        required autocomplete="username"></label><label>Password (12 characters minimum)<input
+                        minlength="12" maxlength="256" type="password" name="password" required
+                        autocomplete="new-password"></label><button class="primary" disabled>Register</button>
+                <p role="status">The account service must be connected to register.</p>
+            </form><a href="access.html">Already registered? Start Login</a>
+        </section>
+    </main>
+    <footer><img class="brand" src="assets/brand.webp" alt="Supplier Base">
+        <div class="footer-links"><a href="index.html#contact">Contact</a><a href="legal.html">Legal notice /
+                Impressum</a><a href="privacy.html">Privacy</a></div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#080e16">
+    <title>Member login | Supplier Base</title>
+    <meta name="description" content="Sign in to your Supplier Base workspace for industrial buyers and suppliers.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Member login | Supplier Base">
+    <meta property="og:description"
+        content="Sign in to your Supplier Base workspace for industrial buyers and suppliers.">
+    <meta name="robots" content="noindex,follow">
+    <link rel="stylesheet" href="css/styles.css">
+    <script defer src="js/main.js"></script>
+</head>
+
+<body><a class="skip" href="#main">Skip to content</a>
+    <header><a href="index.html" aria-label="Supplier Base home"><img class="brand" src="assets/brand.webp"
+                alt="Supplier Base"></a>
+        <nav aria-label="Main navigation"><a href="offering.html">Offering</a><a
+                href="index.html#investors">Investors</a><a href="index.html#vision">Vision</a><a
+                href="about.html">About us</a><a href="index.html#contact">Contact</a><a class="navlogin"
+                href="access.html">Log in</a></nav>
+    </header>
+    <main id="main">
+        <section class="page" id="signin">
+            <p class="over">Member access</p>
+            <h1>Start Login<span>.</span></h1>
+            <p class="lede">Sign in to your OEM or supplier workspace.</p><a href="register.html">New member? Register /
+                First Start</a>
+            <form id="auth" method="post" data-mode="login"><label>Account type<select name="role">
+                        <option>OEM</option>
+                        <option>Supplier</option>
+                    </select></label><label>Business email<input type="email" name="email" required
+                        autocomplete="username"></label><label>Password<input type="password" name="password" required
+                        autocomplete="current-password"></label><button class="primary" disabled>Log in</button>
+                <p role="status">Login not successfull</p>
+            </form>
+        </section><template id="workspace">
+            <section class="page">
+                <p class="over" id="memberRole"></p>
+                <h1>Your workspace<span>.</span></h1>
+                <p class="lede" id="account-state"></p>
+                <p id="gate-note">Your account is active. Company verification unlocks scouting and profile editing.</p>
+                <button id="logout" type="button">Log out</button>
+                <div class="message-widget"><button id="inbox-toggle" type="button" aria-controls="inbox"
+                        aria-expanded="false">Messages <span id="unread" aria-label="1 unread message">1</span></button>
+                    <section id="inbox" aria-label="Account messages" hidden>
+                        <h2>Messages</h2>
+                        <p class="sender">Supplier Base · Account security</p>
+                        <p id="mail-intro"></p><button id="show-code" type="button" aria-controls="code-form">Enter
+                            confirmation code</button>
+                        <form id="code-form" hidden><label>Email confirmation code<input name="code"
+                                    autocomplete="one-time-code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6"
+                                    required></label><button>Confirm email</button></form><button id="send-code"
+                            type="button">Request a new code</button>
+                        <p id="mail-status" role="status"></p>
+                    </section>
+                </div>
+                <div id="workspace-tools">
+                    <h2>Your shortlist</h2>
+                    <form id="search"><label>Scouting brief<input id="brief"
+                                placeholder="e.g. ISO 9001 and production sites"></label><label>Looking for<select
+                                id="role">
+                                <option>Supplier</option>
+                                <option>OEM</option>
+                            </select></label><label>Profile focus<select id="filter">
+                                <option>All areas</option>
+                                <option>Operations</option>
+                                <option>Assurance</option>
+                                <option>Company</option>
+                            </select></label><button>Update shortlist</button></form>
+                    <p id="results" role="status"></p>
+                    <div id="matches"></div>
+                    <details id="draft">
+                        <summary><small>Private session preview</small>Add a company profile</summary>
+                        <p>Use sample business information to try matching. Drafts are held in this tab until you
+                            reload.</p>
+                        <form id="profile"><label>Account type<select name="role">
+                                    <option>Supplier</option>
+                                    <option>OEM</option>
+                                </select></label><label>Company name<input name="Company name" type="text"
+                                    required></label><label>Industry<input name="Industry"
+                                    type="text"></label><label>Product portfolio<input name="Product portfolio"
+                                    type="text" required></label><label>Production sites<input name="Production sites"
+                                    type="text"></label><label>Financial stability<input name="Financial stability"
+                                    type="text"></label><label>Founding date<input name="Founding date"
+                                    type="text"></label><label>VAT ID<input name="VAT ID"
+                                    type="text"></label><label>D-U-N-S number<input name="D-U-N-S number"
+                                    type="text"></label><label>Supplier assurance rating<input
+                                    name="Supplier assurance rating" type="text"></label><label>TISAX assessment<input
+                                    name="TISAX assessment" type="text"></label><label>ESG disclosures<input
+                                    name="ESG disclosures" type="text"></label><label>ISO 9001 certification<input
+                                    name="ISO 9001 certification" type="text"></label><label>Shareholders<input
+                                    name="Shareholders" type="text"></label><label>Sales phone<input name="Sales phone"
+                                    type="tel"></label><label>Sales email<input name="Sales email"
+                                    type="email"></label><button>Include in shortlist</button></form>
+                    </details>
+                    <p class="planned">In development <button disabled>Deal sourcing</button> <button
+                            disabled>Contracting</button></p>
+                </div>
+            </section>
+        </template>
+    </main>
+    <footer><img class="brand" src="assets/brand.webp" alt="Supplier Base">
+        <div class="footer-links"><a href="index.html#contact">Contact</a><a href="legal.html">Legal notice /
+                Impressum</a><a href="privacy.html">Privacy</a></div>
+    </footer>
+</body>
+
+</html>
